@@ -1,0 +1,107 @@
+
+{
+  "comingSoonMovies": [
+    {
+      "id": "1",
+      "title": "El Camino",
+      "rating": 4.8,
+      "reviews": 12,
+      "image": "/images/el-camino.jpg"
+    },
+    {
+      "id": "2",
+      "title": "Tenet",
+      "rating": 5.0,
+      "reviews": 38,
+      "image": "/images/tenet.jpg"
+    },
+    {
+      "id": "3",
+      "title": "After",
+      "rating": 4.6,
+      "reviews": 9,
+      "image": "/images/after.jpg"
+    },
+    {
+      "id": "4",
+      "title": "Archer",
+      "rating": 4.8,
+      "reviews": 12,
+      "image": "/images/archer.jpg"
+    },
+    {
+      "id": "5",
+      "title": "The Spongebob Movie",
+      "rating": 4.8,
+      "reviews": 12,
+      "image": "/images/spongebob.jpg"
+    },
+    {
+      "id": "6",
+      "title": "Tides",
+      "rating": 4.8,
+      "reviews": 12,
+      "image": "/images/tides.jpg"
+    },
+    {
+      "id": "7",
+      "title": "The Reckoning",
+      "rating": 4.8,
+      "reviews": 12,
+      "image": "/images/reckoning.jpg"
+    }
+  ],
+
+
+  "trendingMovies": [
+    {
+      "id": "8",
+      "title": "The Batman",
+      "rating": 4.8,
+      "reviews": 12,
+      "image": "/images/batman.jpg"
+    },
+    {
+      "id": "9",
+      "title": "Mortal Kombat",
+      "rating": 4.5,
+      "reviews": 7,
+      "image": "/images/mortal-kombat.jpg"
+    },
+    {
+      "id": "10",
+      "title": "Resident Evil",
+      "rating": 4.0,
+      "reviews": 9,
+      "image": "/images/resident-evil.jpg"
+    },
+    {
+      "id": "11",
+      "title": "Jungle Cruise",
+      "rating": 4.8,
+      "reviews": 12,
+      "image": "/images/jungle-cruise.jpg"
+    },
+    {
+      "id": "12",
+      "title": "Black Adam",
+      "rating": 4.8,
+      "reviews": 12,
+      "image": "/images/black-adam.jpg"
+    },
+    {
+      "id": "13",
+      "title": "The Marksman",
+      "rating": 4.8,
+      "reviews": 12,
+      "image": "/images/marksman.jpg"
+    },
+    {
+      "id": "14",
+      "title": "No Man's Land",
+      "rating": 4.8,
+      "reviews": 12,
+      "image": "/images/no-mans-land.jpg"
+    }
+  ]
+}
